@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+app/config.js
+.DS_Store
+shots/
+dist/
+supabase/.temp/
+supabase/.branches/
+*.log

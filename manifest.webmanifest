@@ -1,0 +1,10 @@
+{
+  "name": "Cadence",
+  "short_name": "Cadence",
+  "description": "Personalised gym + running coaching",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2EFFB",
+  "theme_color": "#F2EFFB",
+  "orientation": "portrait"
+}

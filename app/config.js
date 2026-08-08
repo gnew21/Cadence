@@ -1,0 +1,4 @@
+window.CADENCE_CONFIG = {
+  SUPABASE_URL: 'https://pmrujwosmeouninphjpi.supabase.co',
+  SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBtcnVqd29zbWVvdW5pbnBoanBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYxNjExMDYsImV4cCI6MjEwMTczNzEwNn0.dUViu5hNSVyZ2jGvdZWnJ4VzFlCthNrjowedgtNcKyc',
+};

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#F2EFFB">
+<meta name="description" content="Cadence — personalised gym + running coaching.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141126'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='19' font-weight='800' fill='%23fff' text-anchor='middle'%3Ec%3C/text%3E%3C/svg%3E">
+<title>Cadence</title>
+<link rel="stylesheet" href="./app/fonts.css">
+<link rel="stylesheet" href="./app/styles.css">
+</head>
+<body>
+  <div id="aurora"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+  <div id="rolebar"></div>
+  <div id="frame">
+    <div id="phone">
+      <div id="screen"></div>
+      <div id="tabbar"></div>
+    </div>
+    <div id="coachwrap" style="display:none">
+      <div class="co-head" id="coachhead"></div>
+      <div class="co-body" id="coachbody"></div>
+    </div>
+  </div>
+  <div id="callwrap"><div id="callbody"></div></div>
+  <div id="sheetwrap"><div class="dim"></div><div id="sheet"></div></div>
+  <div id="toast"></div>
+
+  <!-- config first: blank keys = demo mode, no backend needed -->
+  <script src="./app/config.js" onerror="window.CADENCE_CONFIG={}"></script>
+
+  <!-- domain + engine -->
+  <script src="./app/icons.js"></script>
+  <script src="./app/data.js"></script>
+  <script src="./app/engine.js"></script>
+  <script src="./app/store.js"></script>
+  <script src="./app/charts.js"></script>
+  <script src="./app/library.js"></script>
+
+  <!-- data layer -->
+  <script src="./app/api.js"></script>
+
+  <!-- ui -->
+  <script src="./app/client.js"></script>
+  <script src="./app/client2.js"></script>
+  <script src="./app/community.js"></script>
+  <script src="./app/integrations.js"></script>
+  <script src="./app/call.js"></script>
+  <script src="./app/coach.js"></script>
+  <script src="./app/auth.js"></script>
+  <script src="./app/main.js"></script>
+
+  <!-- supabase (module) — fires cadence:ready when the client is up -->
+  <script type="module" src="./app/supabase-client.js"></script>
+</body>
+</html>

@@ -54,7 +54,7 @@ const API = {
   /** Pull one client (and everything hanging off them) into the in-memory shape. */
   async loadClient(profileRow){
     const uid = profileRow.id;
-    const [logsR, msgsR, callsR, mediaR, flagsR, prefsR, progR] = await Promise.all([
+    const [logsR, msgsR, callsR, mediaR, flagsR, prefsR, progR, exPrefR, intR] = await Promise.all([
       API.sb.from('workout_logs').select('*, set_logs(*)').eq('user_id', uid).order('performed_at'),
       API.sb.from('messages').select('*').eq('user_id', uid).order('created_at'),
       API.sb.from('coach_calls').select('*').eq('user_id', uid).neq('status','cancelled'),
